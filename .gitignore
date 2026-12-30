@@ -1,10 +1,11 @@
-# Only the documentation and the app source belong in this repository.
+# Only the documentation and the app belong in this repository.
 /*
 !/.gitignore
 !/README.md
 !/PROTOCOL.md
 !/USER_GUIDE.md
 !/app/
+!/TrickstickLoader.exe
 
 # Build output
 bin/
