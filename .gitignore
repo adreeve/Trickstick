@@ -1,0 +1,14 @@
+# Only the documentation and the app source belong in this repository.
+/*
+!/.gitignore
+!/README.md
+!/PROTOCOL.md
+!/USER_GUIDE.md
+!/app/
+
+# Build output
+bin/
+obj/
+publish/
+.vs/
+*.user
